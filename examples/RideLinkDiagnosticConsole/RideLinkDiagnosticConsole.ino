@@ -321,7 +321,7 @@ void setup() {
   Serial.setTimeout(100);
   bike.onTelemetry(telemetry);
   bike.onRawFrame(rawFrame);
-  bike.begin("fa:ac:e2:ef:73:a5");
+  bike.begin("xx:xx:xx:xx:xx:xx");
   delay(50);
   printStart();
 }
