@@ -44,7 +44,7 @@ void setup() {
 
   // Start Bluetooth and store the bike's BLE address.
   // Replace this address if your bike uses a different one.
-  bike.begin("fa:ac:e2:ef:73:a5");
+  bike.begin("xx:xx:xx:xx:xx:xx");
 }
 
 void loop() {
