@@ -19,7 +19,7 @@ void setup() {
   Serial.begin(115200);
   pinMode(BUTTON_PIN, INPUT_PULLUP); // button connects GPIO to GND
   bike.onTelemetry(telemetry);
-  bike.begin("fa:ac:e2:ef:73:a5");
+  bike.begin("xx:xx:xx:xx:xx:xx");
 }
 
 void loop() {
